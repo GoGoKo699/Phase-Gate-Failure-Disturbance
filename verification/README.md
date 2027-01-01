@@ -17,3 +17,11 @@ The test constructs the charge probabilities and all conditional failure overlap
 The [analytical argument](../science/branches.md) supports the general statement.
 
 [Code](check.py) · [Model](../science/result.md)
+
+## [One qubit during storage](../science/qubit-memory.md)
+
+Run `python3 verification/check_qubit_memory.py` with Python 3.10 or later and NumPy. Keep assertions enabled. The [spectral check](check_qubit_memory.py) samples complex success coefficients and rejection isometries that can change the data bit. It compares a direct phase average with the rotated coefficient calculation and tests both inequalities. A two-call example distinguishes the diagonal comparison from the trace norm. These finite cases test the bound. They do not prove that the instrument attains it for all phases.
+
+```text
+240 spectral inequalities passed. Two-call success 0.409269852.
+```
