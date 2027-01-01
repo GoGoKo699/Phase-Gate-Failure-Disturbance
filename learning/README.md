@@ -48,6 +48,10 @@ Within each section, the question builds on the preceding entry unless a differe
 | M27 · M26 | How is joint channel error certified? | Bound by convexity and saturate on an extreme-weight superposition. [Source](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) |
 | M28 · M27 | What happens when padding vanishes? | Verify the limiting kernel and normalization at maximal success. [Checks](../verification/README.md) |
 | M29 · M28 | How much does a leftover query block matter? | Compare the neighboring admissible chain lengths. [Model](../science/result.md) |
-| M30 · M20,M27,M29 | When can high acceptance and low damage coexist? | Relate the query-to-batch ratio to the square root of the allowed error. [Model](../science/result.md) |
+| M30 · M20,M27,M29 | When can high acceptance and low damage coexist? | Relate the query-to-batch ratio to the square root of the allowed error. Compare [unrestricted memory](../science/result.md) with [one stored qubit](../science/qubit-memory.md). |
 
 [Overview](../README.md) · [Sources](../references/README.md)
+
+## Testing the memory restriction
+
+Use Watrous, [§2.2 on channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf), to check how an isometry fixes the two rejected Gram matrices. Return to [§3.3.3 on channel distances](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) and apply a Bell test after rejection. In the [two-call example](../science/qubit-memory.md), why does taking just the charge diagonal reduce the measured variation from √3/2 to 1/2? Compare the [spectral check](../verification/check_qubit_memory.py) with the charge bound in M18.

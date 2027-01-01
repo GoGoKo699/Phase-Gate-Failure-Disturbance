@@ -23,3 +23,7 @@ Sections 3.1–3.3 connect tests, fidelity and completely bounded trace distance
 This comparison covers the stated models and makes no claim of exhaustive priority.
 
 [Scientific result](../science/result.md) · [Learning guide](../learning/README.md)
+
+## Adding a memory limit
+
+The [one-qubit program](https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/science/result.md) bounds the overlap of shifted success amplitudes. The [rejected-channel inequality](../science/qubit-memory.md) makes that overlap constrain damage even if the recovery changes data populations. This extension concerns a single later qubit. It leaves the delayed batch result under its original storage assumptions.
