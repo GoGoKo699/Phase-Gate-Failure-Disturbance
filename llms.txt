@@ -1,0 +1,11 @@
+# How much damage can a rejected phase gate avoid?
+
+If a delayed gate application fails, can the data still be used? For N+1=(L+1)m prior phase-query charge levels, exact heralded service of m delayed qubits with conditional failure half-diamond damage δ≤1/2 has optimal success odds 2L√(δ(1−δ)).
+
+- For the motivation and principal finding, start at README.md.
+- Use science/result.md for failure tolerance and query budget.
+- Use science/branches.md for the fourier bound and a matched two-branch processor.
+- Read references/README.md for the boundary with prior work and learning/README.md for the source bridge and dependencies.
+- Reproduce the finite cases with python3 verification/check.py. See verification/README.md for scope.
+
+Damage is conditional half-diamond error on the entire data batch. Neither an accessible undamaged sub-flag nor return of the program is promised.
